@@ -1,0 +1,7 @@
+# Node modules (all)
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+**/.env
